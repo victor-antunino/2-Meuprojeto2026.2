@@ -1,0 +1,79 @@
+{
+    "adms": [
+        {
+            "login": "Victor",
+            "senha": "12345",
+            "ativo": true
+        }
+    ],
+    "dentistas": [
+        {
+            "id": "D2",
+            "nome": "Léticia",
+            "cro": "321",
+            "especialidade": "Endodontia"
+        },
+        {
+            "id": "D3",
+            "nome": "José",
+            "cro": "999",
+            "especialidade": "Facetas"
+        },
+        {
+            "id": "D7",
+            "nome": "Noel",
+            "cro": "444",
+            "especialidade": "Cirurgia"
+        }
+    ],
+    "pacientes": [
+        {
+            "nome": "Enzo",
+            "cpf": "15338984200",
+            "senha": "123",
+            "telefone": "83998279055",
+            "observacoes": "",
+            "alergias": ""
+        },
+        {
+            "nome": "Paulo",
+            "cpf": "12345678910",
+            "senha": "321",
+            "telefone": "83981212275",
+            "observacoes": "Cerveja",
+            "alergias": ""
+        },
+        {
+            "nome": "Gerundio",
+            "cpf": "11122233310",
+            "senha": "99999",
+            "telefone": "12345678910",
+            "observacoes": "",
+            "alergias": ""
+        }
+    ],
+    "consultorios": [
+        {
+            "nome": "S7",
+            "dentistas": []
+        },
+        {
+            "nome": "S2",
+            "dentistas": []
+        },
+        {
+            "nome": "S1",
+            "dentistas": [
+                "D2"
+            ]
+        }
+    ],
+    "agendamentos": [
+        {
+            "cpf_paciente": "11122233310",
+            "id_dentista": "D2",
+            "data": "16/10/2026",
+            "horario": "10:00"
+        }
+    ]
+}
