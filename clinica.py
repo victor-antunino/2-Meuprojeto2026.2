@@ -5,7 +5,7 @@ def main():
     base = dados.carregar_dados()
 
     while True:
-        print("\n===== CLÍNICA ODONTOLÓGICA VE 2.0 =====")
+        print("\n===== CLÍNICA ODONTOLÓGICA — MENU =====")
         print("1 - Acessar como paciente")
         print("2 - Acessar como administrador")
         print("0 - Sair do sistema")
@@ -18,10 +18,9 @@ def main():
             adm.menu_adm(base)
         elif opcao == "0":
             dados.salvar_dados(base)
-            print("Sistema de atendimento encerrado. Volte sempre!")
+            print("Sistema de atendimento encerrado!.")
             break
         else:
             print("Opção inválida. Escolha 0, 1 ou 2.")
-
 
 main()

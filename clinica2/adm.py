@@ -1,6 +1,5 @@
 from clinica2 import dados
 
-
 def gestao_dentistas(base):
     while True:
         print("\n===== GESTÃO DE DENTISTAS =====")
@@ -246,7 +245,6 @@ def gestao_consultorios(base):
         else:
             print("Opção inválida.")
 
-
 def gestao_pacientes(base):
     while True:
         print("\n===== GESTÃO DE PACIENTES =====")
@@ -395,7 +393,6 @@ def gestao_pacientes(base):
         else:
             print("Opção inválida.")
 
-
 def agenda_geral(base):
     while True:
         print("\n===== AGENDA GERAL =====")
@@ -518,7 +515,6 @@ def menu_adm(base):
         print("4 - Agenda geral")
         print("5 - Resumo da clínica e relatório em PDF")
         print("0 - Sair do menu administrativo")
-
         opcao = input("\nEscolha uma opção: ")
 
         if opcao == "1":
